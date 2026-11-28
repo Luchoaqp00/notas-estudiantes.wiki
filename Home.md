@@ -2,6 +2,13 @@
 
 **Proyecto de análisis y visualización de datos con Python en Google Colab**
 
+**Integrantes:**
+
+Luis Quiñones Hermosa
+
+Verónica Quiñones Hermosa
+
+
 Repositorio: [Luchoaqp00/notas-estudiantes](https://github.com/Luchoaqp00/notas-estudiantes) · Notebook principal: [`02_analisis_notas.ipynb`](https://colab.research.google.com/github/Luchoaqp00/notas-estudiantes/blob/main/notebooks/02_analisis_notas.ipynb)
 
 ---
